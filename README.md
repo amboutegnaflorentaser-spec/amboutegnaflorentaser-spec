@@ -44,7 +44,7 @@ J'utilise ce compte GitHub comme un laboratoire ouvert et un portfolio technique
 ### 📫 Me contacter
 * 💼 **LinkedIn :**    
 
-* 📧 **Email :** [Votre adresse email professionnelle]
+* 📧 **Email :** amboutegnaflorentaser@gmail.com
 cd ~/projects/amboutegnaflorentaser-spec
 nano README.md
 
